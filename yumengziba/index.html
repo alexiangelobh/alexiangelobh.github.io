@@ -1,0 +1,1028 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>御梦子_梦境主题甜点品牌_御梦子手作烘焙体验</title>
+<meta name="description" content="御梦子是一种以梦境与手作为核心的甜点品牌，主打季节限定御梦子礼盒、御梦子手作课程与线上预订体验，传递松弛而细腻的生活美学。">
+<meta name="keywords" content="御梦子,御梦子甜点,御梦子礼盒,御梦子手作,御梦子品牌">
+<meta name="author" content="御梦子品牌">
+<meta property="og:title" content="御梦子_梦境主题甜点品牌_御梦子手作烘焙体验">
+<meta property="og:description" content="御梦子以梦境命名甜点，用当季食材与手作温度，做一份可以慢慢品尝的心意。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.yumengzi.example/">
+<style>
+:root{
+  --brand:#3b4ea8;
+  --brand-deep:#263173;
+  --brand-soft:#e8ecfa;
+  --accent:#c96a8b;
+  --accent-soft:#fbe9f0;
+  --ink:#1e2233;
+  --ink-2:#4d5570;
+  --ink-3:#8a90a6;
+  --line:#dfe3f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(38,49,115,.08);
+  --shadow-hover:0 16px 40px rgba(38,49,115,.16);
+  --wrap:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--accent);color:#fff;}
+
+.wrap{width:92%;max-width:var(--wrap);margin:0 auto;}
+
+/* ---------- 顶部提示条 ---------- */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#e9ecff;
+  font-size:.82rem;
+  text-align:center;
+  padding:.5rem 1rem;
+  letter-spacing:.02em;
+}
+
+/* ---------- 导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-deep);
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:12px;
+  background:radial-gradient(circle at 30% 30%,#6d7ee0,var(--brand-deep));
+  position:relative;flex:none;
+  box-shadow:0 6px 16px rgba(38,49,115,.35);
+}
+.logo-mark::after{
+  content:"";position:absolute;inset:9px;border-radius:50%;
+  border:2px solid rgba(255,255,255,.85);
+  border-right-color:transparent;border-bottom-color:transparent;
+  transform:rotate(35deg);
+}
+.nav-links{display:flex;align-items:center;gap:.3rem;flex-wrap:wrap;}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .22s ease,color .22s ease;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+.nav-links a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:12px;padding:.5rem .8rem;
+  font-size:.9rem;cursor:pointer;font-weight:600;
+}
+@media (max-width:860px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:.4rem .8rem 1rem;
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.75rem .6rem;border-radius:10px;}
+}
+
+/* ---------- 主视觉 ---------- */
+.hero{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 82% -10%,#dfe5ff 0%,transparent 60%),
+    radial-gradient(900px 420px at 8% 110%,#fbe4ee 0%,transparent 55%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand-deep);
+  border-radius:999px;padding:.32rem .9rem;font-size:.82rem;font-weight:600;
+  letter-spacing:.06em;margin-bottom:1rem;
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);}
+h1{
+  font-size:clamp(1.9rem,4.6vw,3rem);
+  letter-spacing:.01em;color:var(--brand-deep);
+  margin-bottom:.5em;
+}
+h1 .thin{display:block;font-size:.5em;font-weight:500;color:var(--ink-2);letter-spacing:.16em;margin-top:.5rem;}
+.hero p.lead{font-size:1.03rem;color:var(--ink-2);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease,color .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(59,78,168,.32);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 14px 30px rgba(59,78,168,.4);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+.hero-visual{
+  position:relative;border-radius:26px;overflow:hidden;
+  box-shadow:var(--shadow-hover);
+  background:var(--card);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.94);border-radius:14px;
+  padding:.6rem .9rem;font-size:.82rem;color:var(--brand-deep);
+  box-shadow:var(--shadow);font-weight:700;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;
+  margin-top:1.6rem;max-width:26rem;
+}
+.hero-stats div{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.7rem .8rem;text-align:center;
+}
+.hero-stats strong{display:block;font-size:1.25rem;color:var(--brand-deep);}
+.hero-stats span{font-size:.78rem;color:var(--ink-3);}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+}
+
+/* ---------- 通用 section ---------- */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0;}
+.section-head{max-width:44em;margin-bottom:2rem;}
+.section-head .kicker{
+  font-size:.8rem;letter-spacing:.2em;color:var(--accent);font-weight:700;
+  text-transform:uppercase;display:block;margin-bottom:.6rem;
+}
+h2{font-size:clamp(1.5rem,3.2vw,2.15rem);color:var(--brand-deep);}
+.section-head p{color:var(--ink-2);}
+
+/* ---------- 特色卡片 ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c9d2f5;}
+.card .ico{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.3rem;font-weight:800;
+  margin-bottom:1rem;
+}
+.card h3{font-size:1.12rem;color:var(--brand-deep);}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0;}
+
+/* ---------- 产品区 ---------- */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .2s ease;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{position:relative;flex:1 1 220px;max-width:300px;}
+.search-box input{
+  width:100%;padding:.6rem .9rem .6rem 2.2rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.9rem;color:var(--ink);
+  font-family:inherit;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+.search-box::before{
+  content:"⌕";position:absolute;left:.75rem;top:50%;transform:translateY(-52%);
+  color:var(--ink-3);font-size:1.05rem;
+}
+.filter-empty{
+  display:none;text-align:center;color:var(--ink-3);padding:2rem 0;font-size:.95rem;
+}
+.filter-empty.show{display:block;}
+
+.product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem;}
+.product{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.product:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.product .thumb{position:relative;overflow:hidden;background:var(--brand-soft);}
+.product .thumb img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s ease;}
+.product:hover .thumb img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(255,255,255,.95);color:var(--brand-deep);
+  border-radius:999px;padding:.22rem .7rem;font-size:.76rem;font-weight:700;
+}
+.product-body{padding:1.1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.product-body h3{font-size:1.05rem;margin-bottom:.35rem;}
+.product-body .meta{font-size:.82rem;color:var(--accent);font-weight:600;margin-bottom:.55rem;}
+.product-body p{font-size:.9rem;color:var(--ink-2);flex:1;}
+.product-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.9rem;
+  padding-top:.8rem;border-top:1px dashed var(--line);
+}
+.price{font-weight:800;color:var(--brand-deep);font-size:1.02rem;}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .8rem;font-size:.8rem;cursor:pointer;
+  transition:all .2s ease;font-family:inherit;
+}
+.fav-btn:hover{border-color:var(--accent);color:var(--accent);}
+.fav-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700;}
+
+/* ---------- 工艺/故事 ---------- */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.split img{border-radius:22px;box-shadow:var(--shadow);width:100%;}
+.split .kicker{
+  font-size:.8rem;letter-spacing:.2em;color:var(--accent);font-weight:700;display:block;margin-bottom:.6rem;
+}
+.timeline{margin-top:1.2rem;border-left:2px solid var(--brand-soft);padding-left:1.1rem;}
+.timeline li{margin-bottom:1rem;position:relative;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.5rem;top:.55rem;width:10px;height:10px;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);
+}
+.timeline strong{color:var(--brand-deep);}
+.timeline span{display:block;color:var(--ink-2);font-size:.92rem;}
+@media (max-width:820px){ .split{grid-template-columns:1fr;} }
+
+/* ---------- 手作课程 ---------- */
+.course-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;}
+.course{
+  background:linear-gradient(160deg,#ffffff,#f4f6ff);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.course:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.course h3{color:var(--brand-deep);font-size:1.1rem;}
+.course .term{
+  font-size:.8rem;color:#fff;background:var(--accent);border-radius:999px;
+  padding:.18rem .7rem;align-self:flex-start;margin-bottom:.8rem;font-weight:700;
+}
+.course p{color:var(--ink-2);font-size:.93rem;flex:1;}
+.course .foot{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;}
+.like-btn{
+  border:none;background:var(--brand-soft);color:var(--brand-deep);
+  border-radius:999px;padding:.4rem .9rem;font-size:.84rem;cursor:pointer;
+  font-family:inherit;font-weight:600;transition:all .2s ease;
+}
+.like-btn:hover{background:var(--brand);color:#fff;}
+.like-btn.liked{background:var(--accent);color:#fff;}
+
+/* ---------- 资讯 ---------- */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;}
+.news{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:box-shadow .25s ease,transform .25s ease;
+}
+.news:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.news time{font-size:.8rem;color:var(--ink-3);display:block;margin-bottom:.5rem;letter-spacing:.04em;}
+.news h3{font-size:1.05rem;color:var(--brand-deep);}
+.news p{font-size:.92rem;color:var(--ink-2);margin bottom:.6rem;}
+.news button{
+  background:none;border:none;color:var(--brand);font-weight:700;font-size:.88rem;
+  cursor:pointer;padding:.3rem 0;font-family:inherit;
+}
+.news button:hover{color:var(--accent);}
+.news .more{display:none;color:var(--ink-2);font-size:.9rem;border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.2rem;}
+.news .more.open{display:block;}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:800px;margin:0 auto;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q .plus{
+  flex:none;width:24px;height:24px;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-deep);display:grid;place-items:center;font-size:1rem;transition:transform .25s ease;
+}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;color:var(--ink-2);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:360px;padding-bottom:1.1rem;}
+
+/* ---------- 页脚 ---------- */
+.site-footer{
+  background:linear-gradient(180deg,var(--brand-deep),#1b2350);
+  color:#c9d0f0;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.footer-grid h4{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.footer-grid a{color:#c9d0f0;font-size:.9rem;display:block;padding:.22rem 0;transition:color .2s ease;}
+.footer-grid a:hover{color:#fff;}
+.footer-grid p{font-size:.9rem;color:#a9b2dd;}
+.footer-logo{font-size:1.25rem;font-weight:800;color:#fff;letter-spacing:.08em;margin-bottom:.6rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.82rem;color:#98a1cc;
+}
+@media (max-width:860px){ .footer-grid{grid-template-columns:1fr 1fr;} }
+@media (max-width:560px){ .footer-grid{grid-template-columns:1fr;} }
+
+/* ---------- 浮动控件 ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.2rem;
+  box-shadow:0 10px 24px rgba(38,49,115,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s ease,transform .25s ease,background .2s ease;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--brand-deep);}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;z-index:90;opacity:0;visibility:hidden;
+  transition:opacity .25s ease,transform .25s ease;
+  box-shadow:0 12px 30px rgba(30,34,51,.35);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ---------- 详情弹窗 ---------- */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(24,29,58,.55);z-index:100;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;
+  padding:1.8rem;box-shadow:0 24px 60px rgba(20,26,60,.4);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(12px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{color:var(--brand-deep);font-size:1.15rem;}
+.modal p{font-size:.93rem;color:var(--ink-2);}
+.modal-close{
+  margin-top:.6rem;width:100%;border:none;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:700;
+  padding:.7rem;cursor:pointer;font-family:inherit;font-size:.94rem;
+  transition:background .2s ease;
+}
+.modal-close:hover{background:var(--brand);color:#fff;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">御梦子冬季特辑已上线 · 2026 年 12 月 3 日 · 全场礼盒即日起可预约定制</div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="御梦子 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      御梦子
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#features">品牌理念</a>
+      <a href="#products">御梦子礼盒</a>
+      <a href="#craft">手作工艺</a>
+      <a href="#courses">体验课程</a>
+      <a href="#news">品牌资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 主视觉 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span>梦境主题 · 手作甜点 · 当季限定</span>
+        <h1 id="heroTitle">御梦子
+          <span class="thin">把一份柔软的梦境，做成可以慢慢品尝的心意</span>
+        </h1>
+        <p class="lead">御梦子是一间以梦境为灵感的甜点品牌。我们相信，好的甜点不必喧哗：当季的鲜果、轻乳霜与手工慢烤的酥底层层叠放，一口下去，像在清醒与睡意之间短暂停留。每一枚御梦子都保留手作的细微差别，也因此更接近真实。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览御梦子礼盒</a>
+          <a class="btn btn-ghost" href="#courses">预约手作课程</a>
+        </div>
+        <div class="hero-stats" aria-label="品牌数据">
+          <div><strong>36</strong><span>款季节限定</span></div>
+          <div><strong>12</strong><span>座城市直送</span></div>
+          <div><strong>4.9</strong><span>用户满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=70" alt="御梦子手作甜点礼盒与奶油蛋糕的静物摆拍" loading="eager" width="900" height="675">
+        <span class="hero-badge">冬季限定 · 御梦子雾白礼盒</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Brand Philosophy</span>
+        <h2 id="featTitle">御梦子为什么值得被认真对待</h2>
+        <p>我们不做流水线上的甜点，只做能说明来路的甜点。从原料挑选到包装封口，御梦子用一套近乎固执的标准，把“梦境感”落到可验证的细节里。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>当季原料优先</h3>
+          <p>御梦子的每一款配方都跟随季节调整。冬春用柑橘与莓果，夏秋换成白桃、无花果与栗子，不依赖香精去弥补口感上的空洞。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>低糖轻乳霜配比</h3>
+          <p>我们反复调整乳霜与糖的比例，让甜味停留在前段。吃完一枚御梦子，你记得的是食材本身的清亮，而不是厚重的甜腻。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>手工慢烤酥底</h3>
+          <p>御梦子的酥底坚持小批量烘烤，每一炉不超过三十份。出炉后静置降温再入馅，让层次在口感上真正立得起来。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>冷链直送</h3>
+          <p>覆盖十二座城市的冷链直送体系，保温袋与冰袋按季节更换规格，让御梦子抵达时仍保持出品当天的最佳状态。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>可复用的包装</h3>
+          <p>御梦子礼盒采用可回收纸质结构，封条、内衬与说明卡都能二次利用，作为书签或收纳卡继续留在生活里。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>透明溯源</h3>
+          <p>每盒御梦子都附配方卡与批次号，扫描后可查看原料来源与制作日期，让一份心意有据可查。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品区 -->
+  <section id="products" aria-labelledby="prodTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Signature Collection</span>
+        <h2 id="prodTitle">御梦子礼盒与单品推荐</h2>
+        <p>根据口味偏好挑选，或用标签与搜索快速定位你的那一盒御梦子。点击收藏，方便稍后回来下单。</p>
+      </div>
+
+      <div class="tools">
+        <div class="tags" role="group" aria-label="按类别筛选御梦子">
+          <button class="tag-btn active" data-filter="all">全部</button>
+          <button class="tag-btn" data-filter="gift">礼盒</button>
+          <button class="tag-btn" data-filter="single">单品</button>
+          <button class="tag-btn" data-filter="seasonal">季节限定</button>
+          <button class="tag-btn" data-filter="light">轻盈低糖</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="productSearch" placeholder="搜索御梦子名称或风味…" aria-label="搜索御梦子产品">
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product" data-cat="gift seasonal" data-name="雾白礼盒 柑橘奶油酥">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=70" alt="御梦子雾白礼盒中的柑橘奶油酥与白色包装盒" loading="lazy" width="700" height="480">
+            <span class="badge">冬季限定</span>
+          </div>
+          <div class="product-body">
+            <h3>御梦子 · 雾白礼盒</h3>
+            <div class="meta">柑橘奶油酥 · 六枚装</div>
+            <p>以日本蜜柑与轻乳霜叠合，酥底微咸。白色礼盒配雾面封条，适合作为年末心意送给重要的人。</p>
+            <div class="product-foot">
+              <span class="price">¥128</span>
+              <button class="fav-btn" data-fav>♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="gift" data-name="星屿礼盒 白桃乌龙酥">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=70" alt="御梦子星屿礼盒中的白桃乌龙酥与星形装饰" loading="lazy" width="700" height="480">
+            <span class="badge">人气款</span>
+          </div>
+          <div class="product-body">
+            <h3>御梦子 · 星屿礼盒</h3>
+            <div class="meta">白桃乌龙 · 八枚装</div>
+            <p>白桃果肉裹着乌龙茶香，尾韵清爽。星屿礼盒内含四款口味各两枚，适合多人分享或作为伴手礼。</p>
+            <div class="product-foot">
+              <span class="price">¥168</span>
+              <button class="fav-btn" data-fav>♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="single light" data-name="无糖巧克力御梦子">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=700&q=70" alt="御梦子单品 无糖巧克力慕斯的深色外观" loading="lazy" width="700" height="480">
+            <span class="badge">低糖</span>
+          </div>
+          <div class="product-body">
+            <h3>御梦子 · 无糖黑巧</h3>
+            <div class="meta">62% 可可 · 单枚</div>
+            <p>以麦芽糖醇替代部分蔗糖，保留可可的醇厚结构。入口微苦，随后回甘，适合控糖人群日常享用。</p>
+            <div class="product-foot">
+              <span class="price">¥22</span>
+              <button class="fav-btn" data-fav>♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="single seasonal" data-name="栗子软心御梦子">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?auto=format&fit=crop&w=700&q=70" alt="御梦子栗子软心甜点与秋季坚果配料" loading="lazy" width="700" height="480">
+            <span class="badge">季节限定</span>
+          </div>
+          <div class="product-body">
+            <h3>御梦子 · 栗子软心</h3>
+            <div class="meta">糖渍栗子 · 单枚</div>
+            <p>整颗栗子与细豆沙混合，外裹薄脆壳。咬开的瞬间是温和的粉糯感，是冬天最容易被记住的一口。</p>
+            <div class="product-foot">
+              <span class="price">¥24</span>
+              <button class="fav-btn" data-fav>♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="single light" data-name="柚子乳酪御梦子">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=700&q=70" alt="御梦子柚子乳酪甜点与清爽的黄色果皮" loading="lazy" width="700" height="480">
+            <span class="badge">清爽</span>
+          </div>
+          <div class="product-body">
+            <h3>御梦子 · 柚子乳酪</h3>
+            <div class="meta">日本柚子 · 单枚</div>
+            <p>用柚子皮屑提香，乳酪层加厚三分之一，酸香与奶香同时在口中展开，非常适合午后配茶。</p>
+            <div class="product-foot">
+              <span class="price">¥26</span>
+              <button class="fav-btn" data-fav>♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="gift light" data-name="留白御梦子轻食盒">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=700&q=70" alt="御梦子留白轻食盒的简约包装与低糖搭配" loading="lazy" width="700" height="480">
+            <span class="badge">低糖礼盒</span>
+          </div>
+          <div class="product-body">
+            <h3>御梦子 · 留白轻食盒</h3>
+            <div class="meta">低糖组合 · 四枚装</div>
+            <p>整盒减糖三成，配以燕麦酥底与坚果碎。包装简洁，适合作为日常回礼或办公室分享。</p>
+            <div class="product-foot">
+              <span class="price">¥98</span>
+              <button class="fav-btn" data-fav>♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有找到匹配的御梦子产品，换个关键词试试吧。</p>
+    </div>
+  </section>
+
+  <!-- 手作工艺 -->
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">Handmade Craft</span>
+        <h2 id="craftTitle">一枚御梦子的诞生过程</h2>
+        <p>御梦子的制作由一个不到二十人的团队完成。我们不用工业预拌粉，也不把步骤压缩成几小时就能出品的流水作业。每一枚御梦子都经历至少四道手工环节，这也是它口感的来源。</p>
+        <ul class="timeline">
+          <li>
+            <strong>选料与预处理</strong>
+            <span>当日配送的鲜果当天完成筛选与处理，表皮有磕碰的一律剔除，只保留状态完整的部分。</span>
+          </li>
+          <li>
+            <strong>酥底小批量烘烤</strong>
+            <span>黄油与低筋粉手工搓合，压模后冷藏定型，再以低温慢烤，让边缘呈现均匀的浅金。</span>
+          </li>
+          <li>
+            <strong>馅料手工调制</strong>
+            <span>乳霜与果泥按比例慢速搅打，避免过度充气；栗子与豆沙类则采用手工翻拌，保留颗粒感。</span>
+          </li>
+          <li>
+            <strong>组装与静置</strong>
+            <span>组装完成的御梦子需要在低温环境中静置数小时，让酥底与湿润的内馅达到平衡，再进入包装。</span>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=70" alt="御梦子手作工坊中烘焙师正在制作酥底的过程" loading="lazy" width="900" height="700">
+      </div>
+    </div>
+  </section>
+
+  <!-- 体验课程 -->
+  <section id="courses" aria-labelledby="courseTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Workshop</span>
+        <h2 id="courseTitle">御梦子手作体验课程</h2>
+        <p>从揉面到组装，在两个小时里做出一盒属于自己的御梦子。课程由工坊主理人带教，全程使用当季食材，成品可带回家。</p>
+      </div>
+      <div class="course-list">
+        <article class="course">
+          <span class="term">周末场</span>
+          <h3>入门 · 酥底与乳霜</h3>
+          <p>适合第一次接触烘焙的朋友。从称量开始，学习酥底搓合与乳霜状态判断，完成六枚基础款御梦子，掌握最核心的两个步骤。</p>
+          <div class="foot">
+            <strong class="price">¥288 / 人</strong>
+            <button class="like-btn" data-like="36">♡ 36</button>
+          </div>
+        </article>
+        <article class="course">
+          <span class="term">进阶场</span>
+          <h3>进阶 · 季节馅料调配</h3>
+          <p>以当季水果为主题，讲解果泥浓缩、酸度平衡与吉利丁替代方案，完成八枚组合装御梦子，并学习冷藏保存要点。</p>
+          <div class="foot">
+            <strong class="price">¥368 / 人</strong>
+            <button class="like-btn" data-like="58">♡ 58</button>
+          </div>
+        </article>
+        <article class="course">
+          <span class="term">亲子场</span>
+          <h3>亲子 · 梦境造型课</h3>
+          <p>专为六岁以上儿童设计的亲子场次，用云朵、星月模具体验造型乐趣。家长与孩子共同完成一盒御梦子，过程轻松不赶时间。</p>
+          <div class="foot">
+            <strong class="price">¥228 / 组</strong>
+            <button class="like-btn" data-like="74">♡ 74</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Journal</span>
+        <h2 id="newsTitle">御梦子品牌资讯与分享</h2>
+        <p>关于四季、风味与生活节奏的记录，偶尔也写写工坊里的琐碎日常。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>冬季雾白礼盒开启预订</h3>
+          <p>今年冬季的御梦子雾白礼盒以蜜柑与奶油酥为主线，包装改用更轻的纸质结构。</p>
+          <div class="more">雾白礼盒于十二月初正式发出，首批备货有限。礼盒内附一张手写风格的风味卡，记录每款口味的最佳赏味时间。预订通道开放至月底，可选择指定日期送达，方便你安排在年末的拜访与聚餐。</div>
+          <button data-expand>展开全文</button>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+          <h3>关于低糖配比的一次公开调整</h3>
+          <p>经过三个月的盲测，御梦子把全线产品的糖量下调了约一成。</p>
+          <div class="more">这次调整主要影响乳霜层的甜度，可可与栗子类单品的后味因此更清晰。我们保留了酥底原有的轻微咸度，用来平衡整体口感。配方卡上会标注调整后的糖量范围，便于有控糖需求的顾客参考。</div>
+          <button data-expand>展开全文</button>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>手作课程新增亲子场次</h3>
+          <p>许多家长在周末带着孩子来工坊，我们干脆把这件事单独安排成一个下午。</p>
+          <div class="more">亲子场次在每周六下午两点开始，时长约两小时。课程使用安全的塑料模具与已冷却的酥底，孩子主要负责造型与装饰部分。每组配备一位助教，确保操作节奏不被赶。</div>
+          <button data-expand>展开全文</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center;">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于御梦子的常见问题</h2>
+        <p style="margin-left:auto;margin-right:auto;">下单、保存与配送相关的疑问，先在这里找找答案。</p>
+      </div>
+      <div class="faq" role="list">
+        <div class="faq-item open" role="listitem">
+          <button class="faq-q" aria-expanded="true">御梦子礼盒可以保存多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">含鲜果与乳霜的御梦子在冷藏条件下建议两天内食用完毕；黑巧与栗子类单品可冷藏保存三到四天。所有产品包装上都印有生产批次与建议赏味时间，若需要更长时间保存，可在收到当天冷冻，食用前提前两小时移至冷藏室解冻。</div>
+        </div>
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false">支持哪些城市配送？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">目前御梦子在十二座城市提供冷链直送，覆盖华北、华东与华南的主要城区。下单时输入收货地址会自动判断是否在配送范围内。若不在范围内，可选择到就近合作门店自提，或使用顺丰冷链的次日达服务。</div>
+        </div>
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false">可以定制礼盒口味搭配吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。八枚装及以上的御梦子礼盒支持口味自选，下单备注中写明偏好即可，例如“三枚栗子、三枚柚子、两枚黑巧”。如需企业批量定制或添加卡片内容，请至少提前五个工作日联系客服，我们会安排专人对接。</div>
+        </div>
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false">手作课程需要自己准备材料吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">不需要。课程费用已包含全部食材、工具、围裙与包装盒，你只需要到场。建议穿着方便活动、不怕沾面粉的衣物。课程中使用的器具每场次完成后都会清洗消毒，乳制品与坚果类过敏人群请在预约时提前告知。</div>
+        </div>
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false">收到的御梦子有破损怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">御梦子在运输过程中若出现明显破损或变质，请在签收后二十四小时内拍摄外包装与产品照片并联系客服。经确认属实的产品，我们会安排补发或全额退款，不需要寄回。冷链运输中偶尔出现的轻微挤压一般不影响食用，我们也会在下单页提示更稳妥的包装方式。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">御梦子</div>
+        <p>以梦境为灵感的甜点品牌，坚持当季原料与手工慢作。欢迎在午后走进工坊，闻一闻刚出炉的酥底香气。</p>
+      </div>
+      <div>
+        <h4>御梦子产品</h4>
+        <ul>
+          <li><a href="#products">冬季限定礼盒</a></li>
+          <li><a href="#products">低糖单品系列</a></li>
+          <li><a href="#products">企业定制</a></li>
+          <li><a href="#courses">手作体验课程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解品牌</h4>
+        <ul>
+          <li><a href="#features">品牌理念</a></li>
+          <li><a href="#craft">手作工艺</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与关注</h4>
+        <ul>
+          <li><a href="#top">在线客服 10:00–20:00</a></li>
+          <li><a href="#top">工坊预约参观</a></li>
+          <li><a href="#top">社交媒体账号</a></li>
+          <li><a href="#top">合作与媒体联络</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 御梦子 Yumengzi. 保留所有权利。</span>
+      <span>本站内容为品牌展示用途，产品以实际出货为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">这是一段提示内容。</p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 2. 导航高亮 */
+  var sections = document.querySelectorAll('main section[id], main[id]');
+  var navAnchors = navLinks.querySelectorAll('a');
+  function setActive(){
+    var y = window.scrollY + 140;
+    var current = 'top';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= y) current = sec.id;
+    });
+    navAnchors.forEach(function(a){
+      var href = a.getAttribute('href').slice(1);
+      a.classList.toggle('active', href === current);
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* 3. 产品筛选 + 搜索 */
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var productGrid = document.getElementById('productGrid');
+  var products = Array.prototype.slice.call(productGrid.querySelectorAll('.product'));
+  var searchInput = document.getElementById('productSearch');
+  var emptyTip = document.getElementById('filterEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    products.forEach(function(p){
+      var cats = (p.dataset.cat || '');
+      var name = (p.dataset.name || '') + ' ' + p.textContent;
+      var matchCat = activeFilter === 'all' || cats.indexOf(activeFilter) !== -1;
+      var matchQ = !q || name.toLowerCase().indexOf(q) !== -1;
+      var show = matchCat && matchQ;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 4. Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 5. 收藏状态切换 */
+  productGrid.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-fav]');
+    if(!btn) return;
+    var saved = btn.classList.toggle('saved');
+    btn.textContent = saved ? '♥ 已收藏' : '♡ 收藏';
+    var title = btn.closest('.product').querySelector('h3').textContent;
+    showToast(saved ? '已收藏：' + title : '已取消收藏：' + title);
+  });
+
+  /* 6. 课程点赞数字变化 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    var base = parseInt(btn.dataset.like, 10);
+    var count = base;
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      count = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + count;
+      if(liked) showToast('感谢喜欢这堂御梦子课程');
+    });
+  });
+
+  /* 7. 资讯展开 */
+  document.querySelectorAll('[data-expand]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var more = btn.previousElementSibling;
+      var open = more.classList.toggle('open');
+      btn.textContent = open ? '收起内容' : '展开全文';
+    });
+  });
+
+  /* 8. FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 9. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 10. 弹窗（用于品牌信息与提示） */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('open');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('open');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('open');
+  });
+
+  /* 品牌理念卡片点击：弹窗补充说明 */
+  document.querySelectorAll('#features .card').forEach(function(card){
+    card.style.cursor = 'pointer';
+    card.addEventListener('click', function(){
+      var t = card.querySelector('h3').textContent;
+      var d = card.querySelector('p').textContent;
+      openModal('御梦子 · ' + t, d + ' 这部分标准会在每一批次出品前复核，确保你收到的御梦子与描述一致。');
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "御梦子",
+      "alternateName": "Yumengzi",
+      "description": "御梦子是以梦境为灵感的甜点品牌，主打当季限定礼盒、低糖单品与手作烘焙体验课程。",
+      "logo": "https://www.yumengzi.example/logo.png",
+      "url": "https://www.yumengzi.example/"
+    },
+    {
+      "@type": "WebSite",
+      "name": "御梦子",
+      "url": "https://www.yumengzi.example/",
+      "inLanguage": "zh-CN",
+      "publisher": { "@type": "Brand", "name": "御梦子" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "御梦子礼盒可以保存多久？",
+          "acceptedAnswer": { "@type": "Answer", "text": "含鲜果与乳霜的御梦子在冷藏条件下建议两天内食用完毕；黑巧与栗子类单品可冷藏保存三到四天。" }
+        },
+        {
+          "@type": "Question",
+          "name": "支持哪些城市配送？",
+          "acceptedAnswer": { "@type": "Answer", "text": "目前御梦子在十二座城市提供冷链直送，覆盖华北、华东与华南的主要城区。" }
+        },
+        {
+          "@type": "Question",
+          "name": "可以定制礼盒口味搭配吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "八枚装及以上的御梦子礼盒支持口味自选，下单备注中写明偏好即可。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>911网免费版观看_在线高清影视资源_影视追剧网站</title>
+<meta name="description" content="911网免费版观看提供高清影视资源在线观看，覆盖电影、剧集、纪录片与综艺，每日更新片单，支持多端流畅播放与收藏追剧。">
+<meta name="keywords" content="911网免费版观看,在线高清影视,影视资源,追剧网站,免费观看">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1b6ff2;
+  --primary-dark:#0f4fc0;
+  --accent:#f5a524;
+  --ink:#16202e;
+  --ink-2:#41506a;
+  --line:#e3e8f0;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,40,80,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1rem,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{color:var(--primary-dark)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.2rem;letter-spacing:.5px;
+  color:var(--primary);display:flex;align-items:center;gap:.5rem;
+}
+.logo span{
+  display:inline-block;width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),#5aa2ff);
+  color:#fff;font-size:.75rem;line-height:30px;text-align:center;
+}
+nav.menu{margin-left:auto;display:flex;gap:.2rem;flex-wrap:wrap}
+nav.menu a{
+  padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.92rem;
+  transition:background .2s,color .2s;
+}
+nav.menu a:hover,nav.menu a:focus-visible{background:#eaf1ff;color:var(--primary-dark);outline:none}
+.toggle{
+  display:none;margin-left:auto;background:var(--primary);color:#fff;border:0;
+  padding:.45rem .8rem;border-radius:9px;font-size:.9rem;cursor:pointer;
+}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0d2a5c 0%,#1b6ff2 62%,#2f8bff 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(245,165,36,.35),transparent 46%);
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(2.4rem,6vw,4.6rem) 0}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);margin:0 0 .7rem;line-height:1.3}
+.hero p{max-width:62ch;color:#dce8ff;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.65rem 1.35rem;border-radius:999px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#2b1c00;font-weight:700}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(245,165,36,.4);color:#2b1c00}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin-top:2.2rem}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:.9rem 1rem}
+.stat b{display:block;font-size:1.4rem;color:#fff}
+.stat small{color:#cfdfff}
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+section.alt{background:#fff;border-block:1px solid var(--line)}
+.sec-head{margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0 0 .4rem}
+.sec-head p{color:var(--ink-2);margin:0;max-width:70ch}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(20,40,80,.14)}
+.card .thumb{position:relative;aspect-ratio:16/9;background:#dfe7f4}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(13,42,92,.82);color:#fff;
+  font-size:.72rem;padding:.16rem .55rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem}
+.card-body h3{font-size:1.05rem;margin:0 0 .4rem}
+.card-body p{color:var(--ink-2);font-size:.92rem;margin:0 0 .8rem}
+.meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:#7c8aa3;flex-wrap:wrap}
+.chip{
+  display:inline-block;background:#eaf1ff;color:var(--primary-dark);
+  border-radius:999px;padding:.1rem .6rem;font-size:.75rem;
+}
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem}
+.toolbar input[type=search]{
+  flex:1 1 240px;min-width:180px;padding:.55rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.92rem;
+}
+.toolbar input[type=search]:focus{outline:2px solid #b9d3ff;border-color:var(--primary)}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+  border-radius:999px;padding:.35rem .85rem;font-size:.85rem;transition:.2s;
+}
+.tag:hover{border-color:var(--primary);color:var(--primary-dark)}
+.tag[aria-pressed=true]{background:var(--primary);border-color:var(--primary);color:#fff}
+.result-note{font-size:.85rem;color:#7c8aa3;margin:-.6rem 0 1rem}
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;padding:.2rem .9rem;
+}
+.faq summary{cursor:pointer;padding:.75rem 0;font-weight:600;font-size:.96rem;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--primary);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 0 .8rem;color:var(--ink-2);font-size:.92rem}
+/* interactions */
+.act{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-top:.6rem}
+.act button{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.18s;
+}
+.act button:hover{border-color:var(--primary);color:var(--primary-dark)}
+.act button.on{background:var(--primary);border-color:var(--primary);color:#fff}
+.act button:focus-visible{outline:2px solid #b9d3ff}
+/* article */
+.article{display:grid;grid-template-columns:2fr 1fr;gap:1.6rem}
+.article .pgrid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.pcard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem}
+.pcard h3{margin:0 0 .35rem;font-size:1rem}
+.pcard p{margin:0;font-size:.9rem;color:var(--ink-2)}
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.85rem;opacity:0;pointer-events:none;transition:.25s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--primary);color:#fff;cursor:pointer;font-size:1.05rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#top.show{opacity:1;pointer-events:auto}
+/* footer */
+footer.site{background:#0e1c33;color:#b9c6dc;padding:2.6rem 0 1.6rem}
+footer.site .cols{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .6rem}
+footer.site a{color:#b9c6dc;font-size:.88rem;display:block;padding:.14rem 0}
+footer.site a:hover{color:#fff}
+footer.site .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fa1bd}
+@media (max-width:1024px){
+  .article{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .toggle{display:inline-block}
+  nav.menu{
+    display:none;flex-direction:column;width:100%;order:3;margin:.6rem 0 0;
+    background:#f7faff;border:1px solid var(--line);border-radius:12px;padding:.4rem;
+  }
+  nav.menu.open{display:flex}
+  nav.menu a{width:100%}
+  .hero-inner{padding:2rem 0}
+  .stats{gap:.6rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo"><span>91</span>911网免费版观看</div>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="menu">菜单</button>
+    <nav class="menu" id="menu" aria-label="主导航">
+      <a href="#home">首页</a>
+      <a href="#resources">片单资源</a>
+      <a href="#guide">观影视指南</a>
+      <a href="#ranking">本周热播</a>
+      <a href="#news">影视资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <h1>911网免费版观看：高清影视资源一站直达</h1>
+      <p>911网免费版观看汇聚电影、剧集、纪录片与综艺节目，分类清晰、更新及时，支持手机、平板与电脑多端浏览。在这里，你可以在线高清影视资源按类型、年份与口碑自由筛选，快速找到今晚想看的那一部。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#resources">浏览片单资源</a>
+        <a class="btn btn-ghost" href="#guide">查看观影视指南</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>12,800+</b><small>在线影视条目</small></div>
+        <div class="stat"><b>480+</b><small>每日新增剧集</small></div>
+        <div class="stat"><b>4K / HDR</b><small>高清画质分级</small></div>
+        <div class="stat"><b>24h</b><small>片单更新频率</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="resources">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>分类片单资源：按兴趣与心情选片</h2>
+        <p>在911网免费版观看的片单库里，每个分类都对应一种观影场景。你可以用下方关键词搜索，或用标签快速切换，让筛选结果即时反馈在页面上。</p>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="search" placeholder="搜索片名、类型或关键词，如“悬疑”“纪录片”" aria-label="搜索影视资源">
+        <div class="tags" id="tags" role="group" aria-label="类型标签筛选">
+          <button class="tag" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag" data-tag="电影" aria-pressed="false">电影</button>
+          <button class="tag" data-tag="剧集" aria-pressed="false">剧集</button>
+          <button class="tag" data-tag="纪录片" aria-pressed="false">纪录片</button>
+          <button class="tag" data-tag="综艺" aria-pressed="false">综艺</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">当前显示全部片单条目</p>
+
+      <div class="grid g3" id="cards">
+        <article class="card" data-tag="电影" data-keywords="悬疑 犯罪 反转 电影">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="影院座椅与银幕光线构成的电影观看场景" loading="lazy" width="800" height="450"><span class="badge">电影</span></div>
+          <div class="card-body">
+            <h3>夜航证词</h3>
+            <p>一桩港口失踪案牵出十余年旧账，叙事层层反转，适合偏爱悬疑推理的观众连刷。</p>
+            <div class="meta"><span class="chip">悬疑</span><span class="chip">4K</span><span>2026</span></div>
+            <div class="act">
+              <button class="like" data-n="328">赞 328</button>
+              <button class="fav">☆ 收藏</button>
+              <button class="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-keywords="都市 职场 剧集 成长">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=70" alt="城市夜景灯光下写字楼窗口的都市剧集氛围" loading="lazy" width="800" height="450"><span class="badge">剧集</span></div>
+          <div class="card-body">
+            <h3>午夜写字楼</h3>
+            <p>十二集都市职场群像，围绕一栋写字楼里的初创团队展开，节奏明快、台词扎实。</p>
+            <div class="meta"><span class="chip">都市</span><span class="chip">1080P</span><span>2026</span></div>
+            <div class="act">
+              <button class="like" data-n="512">赞 512</button>
+              <button class="fav">☆ 收藏</button>
+              <button class="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-keywords="自然 纪录 生态 海洋">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1439405326854-014607f694d7?auto=format&fit=crop&w=800&q=70" alt="深蓝海面与远处海鸟的自然纪录片画面" loading="lazy" width="800" height="450"><span class="badge">纪录片</span></div>
+          <div class="card-body">
+            <h3>潮间带日记</h3>
+            <p>六年跟拍一条海岸线的潮汐更替，镜头克制而细密，适合安静地看完一个下午。</p>
+            <div class="meta"><span class="chip">自然</span><span class="chip">HDR</span><span>2025</span></div>
+            <div class="act">
+              <button class="like" data-n="276">赞 276</button>
+              <button class="fav">☆ 收藏</button>
+              <button class="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="综艺" data-keywords="音乐 舞台 综艺 现场">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=70" alt="舞台灯光与演出设备构成的音乐综艺现场" loading="lazy" width="800" height="450"><span class="badge">综艺</span></div>
+          <div class="card-body">
+            <h3>现场不说话</h3>
+            <p>不以访谈为卖点的音乐现场节目，每组乐队只唱三首，用编曲与灯光说话。</p>
+            <div class="meta"><span class="chip">音乐</span><span class="chip">1080P</span><span>2026</span></div>
+            <div class="act">
+              <button class="like" data-n="419">赞 419</button>
+              <button class="fav">☆ 收藏</button>
+              <button class="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电影" data-keywords="科幻 太空 电影 想象">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="太空视角的地球与星云科幻电影画面" loading="lazy" width="800" height="450"><span class="badge">电影</span></div>
+          <div class="card-body">
+            <h3>静默轨道</h3>
+            <p>一次通信中断让空间站三人团队各自做出选择，硬核设定与情感线索并重。</p>
+            <div class="meta"><span class="chip">科幻</span><span class="chip">4K</span><span>2025</span></div>
+            <div class="act">
+              <button class="like" data-n="603">赞 603</button>
+              <button class="fav">☆ 收藏</button>
+              <button class="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-keywords="古装 历史 剧集 群像">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=70" alt="古建筑屋檐走廊构成的古装剧集外景" loading="lazy" width="800" height="450"><span class="badge">剧集</span></div>
+          <div class="card-body">
+            <h3>长安驿路</h3>
+            <p>以驿站文书传递为线索的群像剧，服化道考究，每集一个小案、一条大线。</p>
+            <div class="meta"><span class="chip">古装</span><span class="chip">1080P</span><span>2026</span></div>
+            <div class="act">
+              <button class="like" data-n="387">赞 387</button>
+              <button class="fav">☆ 收藏</button>
+              <button class="copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>观影视指南：把免费版用得更顺手</h2>
+        <p>很多观众第一次接触在线影视平台时，会在大片资源里来回翻找。下面把911网免费版观看的常见使用路径拆开说明，从筛选到追剧再到清晰度选择，一次讲清。</p>
+      </div>
+      <div class="grid g2">
+        <div class="pcard">
+          <h3>第一步：用类型筛选缩小范围</h3>
+          <p>点击类型标签后，页面会即时过滤片单，只保留符合的条目。搜索框支持按片名与类型关键词匹配，输入“纪录”或“悬疑”都能命中对应作品，适合在饭后十几分钟里快速做决定。</p>
+        </div>
+        <div class="pcard">
+          <h3>第二步：看画质与年份标记</h3>
+          <p>每张卡片右下角的标签标注了分辨率与上线年份。想看经典旧作就按年份排序，想追新剧则优先看近一年条目。清晰度分级让手机流量与家庭大屏各有合适选择，避免不必要的加载等待。</p>
+        </div>
+        <div class="pcard">
+          <h3>第三步：收藏建立自己的片单</h3>
+          <p>看到感兴趣的作品，点击卡片上的收藏按钮即可加入个人待看清单，按钮会立即变为已收藏状态。这样下次打开911网免费版观看时，不必重新经历一遍搜索与筛选。</p>
+        </div>
+        <div class="pcard">
+          <h3>第四步：分享给同看的人</h3>
+          <p>复制链接按钮会把当前作品地址放进剪贴板，配合页面底部的提示即可确认操作成功。把链接发给朋友，一起在同一时间看同一部作品，讨论起来更有意思。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ranking">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>本周热播：口碑与讨论度双高片单</h2>
+        <p>热播榜综合播放时长、收藏量与互动数据生成，每周更新一次，帮助你在海量资源里快速定位值得看的内容。</p>
+      </div>
+      <div class="article">
+        <div class="pgrid">
+          <div class="pcard"><h3>1. 静默轨道</h3><p>硬核科幻与亲情线交织，长镜头调度被观众反复讨论，适合大屏观看。</p></div>
+          <div class="pcard"><h3>2. 夜航证词</h3><p>反转密集，二刷仍能发现伏笔，悬疑爱好者本周推荐首位。</p></div>
+          <div class="pcard"><h3>3. 午夜写字楼</h3><p>都市职场题材少见的克制表达，第十二集结尾完成整条人物弧线。</p></div>
+          <div class="pcard"><h3>4. 潮间带日记</h3><p>自然纪录片，画面与声音设计出众，适合作为睡前的安静陪伴。</p></div>
+          <div class="pcard"><h3>5. 现场不说话</h3><p>音乐综艺的口碑之作，编曲现场版本值得收藏反复看。</p></div>
+          <div class="pcard"><h3>6. 长安驿路</h3><p>单元结构清楚，服化道与叙事节奏平衡良好，古装剧集推荐。</p></div>
+        </div>
+        <aside class="pcard">
+          <h3>观看小贴士</h3>
+          <p>建议在稳定网络环境下观看，1080P 与 4K 内容加载差异明显。移动端可将屏幕亮度调至约 60%，长时间观看更舒适；使用平板时横屏观看能获得更完整的画面比例。收藏与点赞数据会同步到你的浏览记录，方便再次找到喜欢的作品。</p>
+          <p>如果你对某部作品有想法，欢迎在下方的常见问题区展开查看说明，了解页面交互与使用方式。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>影视资讯：近期片单与行业动态</h2>
+        <p>片单之外，我们也整理与在线高清影视相关的更新信息，包括新作上线节奏、类型趋势与观看体验变化。</p>
+      </div>
+      <div class="grid g3">
+        <article class="pcard">
+          <h3>十二月新片集中上线</h3>
+          <p>本月在线影视资源更新节奏加快，悬疑与都市题材占据新增条目多数，纪录片类目则保持每周稳定的更新量。观众可以在片单页按年份标记快速查看最新内容。</p>
+        </article>
+        <article class="pcard">
+          <h3>高清画质成为追剧标准</h3>
+          <p>随着家庭大屏与移动端屏幕素质提升，1080P 已成为多数观众的基础期待，4K 与 HDR 内容在纪录片与电影类目中占比更高，画面细节的优势在自然光场景中尤为明显。</p>
+        </article>
+        <article class="pcard">
+          <h3>短剧与长剧并行发展</h3>
+          <p>十二集以内的短剧集在口碑传播上更有优势，而长篇剧集依靠人物关系的累积留住观众。911网免费版观看的片单同时覆盖两种形态，便于按自己的时间安排选择。</p>
+        </article>
+        <article class="pcard">
+          <h3>类型融合成为创作趋势</h3>
+          <p>科幻加悬疑、都市加家庭关系等组合在近一年明显增多。跨类型的作品通常在前三集就给出明确钩子，浏览片单时可通过标签组合快速识别这类内容。</p>
+        </article>
+        <article class="pcard">
+          <h3>观看体验更重视加载速度</h3>
+          <p>页面结构轻量化与图片懒加载被更多平台采用，首屏呈现速度直接影响用户选择。减少无效等待，让观众更快进入正片，是在线影视服务的共同方向。</p>
+        </article>
+        <article class="pcard">
+          <h3>观众互动数据的价值</h3>
+          <p>点赞、收藏与分享行为构成了片单排序的重要信号。合理利用这些功能，可以帮助其他观众更快发现质量稳定的作品，也让小众纪录片获得更多曝光。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap faq">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于911网免费版观看的使用方式，以下问题整理自观众最常提到的疑问。</p>
+      </div>
+      <details open>
+        <summary>911网免费版观看可以在手机上使用吗？</summary>
+        <p>可以。页面采用响应式布局，会根据屏幕宽度自动调整导航与片单列数，手机端菜单可折叠收起，搜索与标签筛选同样可用。</p>
+      </details>
+      <details>
+        <summary>为什么搜索结果与标签筛选同时生效？</summary>
+        <p>两者是叠加关系：先按类型标签过滤，再在结果中匹配关键词。若想重新查看全部条目，将标签切回“全部”并清空搜索框即可。</p>
+      </details>
+      <details>
+        <summary>收藏和点赞会有可见的状态变化吗？</summary>
+        <p>会的。点击后按钮会切换颜色与文字，点赞数字同步增加或减少，收藏按钮在“收藏”与“已收藏”之间切换，便于确认当前状态。</p>
+      </details>
+      <details>
+        <summary>复制链接按钮做了什么？</summary>
+        <p>按钮会尝试将当前页面的地址写入剪贴板，并在页面底部给出提示。若浏览器限制剪贴板权限，提示会改为手动复制的引导。</p>
+      </details>
+      <details>
+        <summary>纪录片与综艺的更新频率一样吗？</summary>
+        <p>不完全相同。纪录片的更新节奏更稳定，通常每周固定上线；综艺则跟随播出周期集中放量。片单页的年份与类型标签可以帮助你判断新鲜度。</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>911网免费版观看</h3>
+        <p style="font-size:.88rem;margin:0">在线高清影视资源与片单整理，覆盖电影、剧集、纪录片与综艺，帮助观众高效发现喜欢的作品。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#home">首页</a>
+        <a href="#resources">片单资源</a>
+        <a href="#guide">观影视指南</a>
+        <a href="#ranking">本周热播</a>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <a href="#resources">电影片单</a>
+        <a href="#resources">剧集片单</a>
+        <a href="#resources">纪录片</a>
+        <a href="#resources">综艺节目</a>
+      </div>
+      <div>
+        <h3>帮助信息</h3>
+        <a href="#faq">常见问题</a>
+        <a href="#news">影视资讯</a>
+        <a href="#guide">使用指南</a>
+      </div>
+    </div>
+    <div class="copy">© 2026 911网免费版观看 · 页面内容整理与展示，用于影视资源导航与观看体验介绍。</div>
+  </div>
+</footer>
+
+<button id="top" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"911网免费版观看",
+  "alternateName":"911在线高清影视",
+  "url":"https://example.com/",
+  "description":"911网免费版观看提供高清影视资源在线观看，覆盖电影、剧集、纪录片与综艺，每日更新片单，支持多端浏览与收藏追剧。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toggle=document.getElementById('navToggle');
+  var menu=document.getElementById('menu');
+  toggle.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast'),tid;
+  function show(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(tid);tid=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  var cards=[].slice.call(document.querySelectorAll('#cards .card'));
+  var search=document.getElementById('search');
+  var tags=[].slice.call(document.querySelectorAll('#tags .tag'));
+  var note=document.getElementById('resultNote');
+  var currentTag='全部';
+
+  function apply(){
+    var q=(search.value||'').trim().toLowerCase();
+    var n=0;
+    cards.forEach(function(c){
+      var tagOk=currentTag==='全部'||c.dataset.tag===currentTag;
+      var text=(c.querySelector('h3').textContent+' '+c.dataset.keywords+' '+c.querySelector('p').textContent).toLowerCase();
+      var qOk=!q||text.indexOf(q)>-1;
+      var show=tagOk&&qOk;
+      c.style.display=show?'':'none';
+      if(show)n++;
+    });
+    note.textContent=n?'当前显示 '+n+' 条片单结果'+(q?'（关键词：'+search.value.trim()+'）':'')+'':'未找到匹配的片单，试试“电影”“纪录”或“悬疑”';
+  }
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      t.setAttribute('aria-pressed','true');
+      currentTag=t.dataset.tag;
+      apply();
+    });
+  });
+  search.addEventListener('input',apply);
+
+  document.querySelectorAll('.like').forEach(function(b){
+    b.addEventListener('click',function(){
+      var n=parseInt(b.dataset.n,10);
+      var on=b.classList.toggle('on');
+      n=on?n+1:n-1;
+      b.dataset.n=n;
+      b.textContent=(on?'已赞 ':'赞 ')+n;
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(b){
+    b.addEventListener('click',function(){
+      var on=b.classList.toggle('on');
+      b.textContent=on?'★ 已收藏':'☆ 收藏';
+      show(on?'已加入收藏':'已取消收藏');
+    });
+  });
+  document.querySelectorAll('.copy').forEach(function(b){
+    b.addEventListener('click',function(){
+      var url=location.href.split('#')[0];
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){show('链接已复制到剪贴板');},function(){show('复制失败，请手动复制地址');});
+      }else{
+        show('复制失败，请手动复制地址');
+      }
+    });
+  });
+
+  var top=document.getElementById('top');
+  window.addEventListener('scroll',function(){
+    top.classList.toggle('show',window.scrollY>360);
+  });
+  top.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

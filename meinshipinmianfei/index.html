@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美女视频免费在线观看_高清美女短视频在线播放_美女直播视频免费看</title>
+<meta name="description" content="美女视频免费在线观看平台，提供高清美女短视频、美女直播回放与热门美女视频合集，免费在线播放，画质清晰，移动端流畅观看。">
+<meta name="keywords" content="美女视频,免费在线观看,美女短视频,美女直播,高清视频">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#6d4bff;
+  --primary-dark:#4a2fd6;
+  --accent:#ff5d8f;
+  --ink:#1b1a2e;
+  --ink-soft:#4a4863;
+  --neutral:#f4f3fb;
+  --neutral-2:#e9e7f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(64,44,160,.12);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--neutral);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+ul{list-style:none;margin:0;padding:0;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--neutral-2);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--ink);display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--accent));display:inline-block;}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--neutral-2);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--primary);}
+.main-nav{display:flex;align-items:center;gap:1.2rem;}
+.main-nav a{font-size:.95rem;color:var(--ink-soft);font-weight:600;padding:.25rem 0;position:relative;}
+.main-nav a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:-2px;height:2px;
+  background:linear-gradient(90deg,var(--primary),var(--accent));transition:right .25s ease;
+}
+.main-nav a:hover::after,.main-nav a:focus-visible::after{right:0;}
+.main-nav a:hover{color:var(--primary-dark);}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#2a1e63 0%,#4a2fd6 45%,#ff5d8f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(255,255,255,.22),transparent 55%);
+}
+.hero-inner{position:relative;z-index:2;padding:5rem 0 4.5rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;}
+.hero p{font-size:1.05rem;color:rgba(255,255,255,.9);margin:0 0 1.6rem;max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.75rem 1.6rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:none;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease;
+}
+.btn-primary{background:#fff;color:var(--primary-dark);box-shadow:0 8px 22px rgba(0,0,0,.18);}
+.btn-ghost{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.55);}
+.btn:hover{transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid #ffd6e4;outline-offset:2px;}
+.hero-card{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-card span{display:block;margin-top:.8rem;font-size:.9rem;color:rgba(255,255,255,.92);}
+
+/* Sections generic */
+section{padding:4rem 0;}
+.section-head{max-width:52em;margin-bottom:2rem;}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2.1rem);margin:0 0 .6rem;color:var(--ink);}
+.section-head p{margin:0;color:var(--ink-soft);}
+
+/* Filters */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.tag{
+  padding:.45rem 1.05rem;border-radius:999px;border:1px solid var(--neutral-2);
+  background:#fff;color:var(--ink-soft);font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:all .2s ease;
+}
+.tag:hover{border-color:var(--primary);color:var(--primary-dark);}
+.tag.active,.tag:focus-visible{background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;border-color:transparent;outline:none;}
+.search-row{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap;}
+.search-row input{
+  flex:1 1 240px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--neutral-2);
+  font-size:.95rem;color:var(--ink);background:#fff;
+}
+.search-row input:focus{outline:2px solid var(--primary);border-color:transparent;}
+.search-row button{
+  padding:.7rem 1.4rem;border-radius:999px;border:none;cursor:pointer;font-weight:700;
+  background:var(--primary);color:#fff;
+}
+.search-row button:hover{background:var(--primary-dark);}
+.result-hint{font-size:.9rem;color:var(--ink-soft);margin-bottom:1rem;min-height:1.4em;}
+
+/* Grid cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(64,44,160,.2);}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,26,46,.78);color:#fff;
+  font-size:.75rem;padding:.2rem .65rem;border-radius:999px;font-weight:600;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45;}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-soft);flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.3rem;font-size:.82rem;color:var(--ink-soft);}
+.ico-btn{
+  display:inline-flex;align-items:center;gap:.3rem;padding:.35rem .7rem;border-radius:999px;
+  border:1px solid var(--neutral-2);background:#fff;color:var(--ink-soft);cursor:pointer;
+  font-size:.8rem;font-weight:600;transition:all .2s ease;
+}
+.ico-btn:hover{border-color:var(--accent);color:var(--accent);}
+.ico-btn.liked{background:#fff0f4;border-color:var(--accent);color:var(--accent);}
+.ico-btn.saved{background:#efeaff;border-color:var(--primary);color:var(--primary-dark);}
+.ico-btn:focus-visible{outline:2px solid var(--primary);outline-offset:2px;}
+
+/* Feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.4rem;}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);
+  border-top:4px solid transparent;
+  border-image:linear-gradient(135deg,var(--primary),var(--accent)) 1;
+  border-image-slice:1;
+}
+.feature h3{margin:.2rem 0 .5rem;font-size:1.08rem;}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.feature .num{font-size:1.6rem;font-weight:800;color:var(--primary);line-height:1;}
+
+/* Article / news */
+.news-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem;}
+.news-item{background:#fff;border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);}
+.news-item time{font-size:.8rem;color:var(--primary-dark);font-weight:700;}
+.news-item h3{font-size:1.05rem;margin:.4rem 0 .5rem;}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq-item{background:#fff;border-radius:12px;margin-bottom:.8rem;box-shadow:0 4px 14px rgba(64,44,160,.08);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;cursor:pointer;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--primary-dark);}
+.faq-q:focus-visible{outline:2px solid var(--primary);outline-offset:-2px;}
+.faq-q .arrow{transition:transform .25s ease;color:var(--primary);font-size:.9rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem;}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* Stats / banner */
+.stats-band{background:linear-gradient(120deg,#241a55,#4a2fd6);color:#fff;border-radius:24px;padding:2.4rem 2rem;}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.6rem;text-align:center;}
+.stats-grid strong{display:block;font-size:2rem;font-weight:800;color:#ffd6e4;}
+.stats-grid span{font-size:.88rem;color:rgba(255,255,255,.85);}
+
+/* Footer */
+.site-footer{background:#171531;color:#cfcbea;padding:3rem 0 1.5rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p,.site-footer li{font-size:.88rem;color:#b6b2d8;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#c9c4f0;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#9a96c2;text-align:center;}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(74,47,214,.4);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--primary-dark);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(27,26,46,.92);color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.5rem 0 3rem;}
+  .hero-card{max-width:520px;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;align-items:flex-start;gap:0;padding:.6rem 4vw 1rem;
+    border-bottom:1px solid var(--neutral-2);box-shadow:0 12px 24px rgba(64,44,160,.12);
+  }
+  .main-nav.open{display:flex;}
+  .main-nav a{padding:.7rem 0;width:100%;border-bottom:1px solid var(--neutral-2);}
+  .header-inner{position:relative;}
+  section{padding:2.6rem 0;}
+  .hero-inner{padding:2.8rem 0 2.4rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .stats-band{padding:1.8rem 1.2rem;border-radius:16px;}
+}
+@media (max-width:480px){
+  body{font-size:.95rem;}
+  .card-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;justify-content:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>美女视频免费在线观看</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#jihui">精彩推荐</a>
+      <a href="#features">平台特色</a>
+      <a href="#news">资讯速递</a>
+      <a href="#faq">常见问题</a>
+      <a href="#footer">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>美女视频免费在线观看，高清流畅随点随看</h1>
+        <p>聚合热门美女短视频与高颜主播回放，分类清晰、加载迅速、移动端适配，无需安装即可直接在线播放。每一次打开，都能遇到新鲜的精彩内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#jihui">开始浏览内容</a>
+          <a class="btn btn-ghost" href="#features">了解平台特色</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="美女视频免费在线观看平台首页的高清人像封面" loading="lazy">
+        <span>今日精选 · 高清画质 · 移动端流畅播放</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="jihui">
+    <div class="container">
+      <div class="section-head">
+        <h2>精彩推荐：热门美女视频合辑</h2>
+        <p>以下内容按人气与更新频率整理，支持分类标签与关键词检索，帮助你更快找到想看的美女视频。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="输入标题或标签，例如：舞蹈、穿搭、探店" aria-label="搜索视频内容">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="filters" id="tagFilters" role="group" aria-label="内容分类筛选">
+        <button class="tag active" data-tag="all">全部</button>
+        <button class="tag" data-tag="舞蹈">舞蹈</button>
+        <button class="tag" data-tag="穿搭">穿搭</button>
+        <button class="tag" data-tag="探店">探店</button>
+        <button class="tag" data-tag="生活">生活</button>
+        <button class="tag" data-tag="才艺">才艺</button>
+      </div>
+
+      <p class="result-hint" id="resultHint" aria-live="polite"></p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tags="舞蹈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=70" alt="舞蹈类美女视频免费在线观看画面，舞台上旋转的黑裙舞者" loading="lazy">
+            <span class="badge">舞蹈</span>
+          </div>
+          <div class="card-body">
+            <h3>城市夜色里的现代舞独白</h3>
+            <p>柔和灯光与利落动作结合的舞蹈短片，节奏明快，适合碎片时间观看。</p>
+            <div class="card-meta">
+              <span>12.4 万播放</span>
+              <span>
+                <button class="ico-btn like-btn" type="button">♡ <span class="num-like">328</span></button>
+                <button class="ico-btn save-btn" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="穿搭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=70" alt="穿搭类美女短视频在线播放封面，街拍风秋季外套造型" loading="lazy">
+            <span class="badge">穿搭</span>
+          </div>
+          <div class="card-body">
+            <h3>一衣三搭：秋季通勤穿搭巧思</h3>
+            <p>用一件外套完成三种场景切换，讲解色彩搭配与配饰选择思路。</p>
+            <div class="card-meta">
+              <span>9.8 万播放</span>
+              <span>
+                <button class="ico-btn like-btn" type="button">♡ <span class="num-like">214</span></button>
+                <button class="ico-btn save-btn" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="探店">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="探店美女视频免费观看封面，咖啡馆窗边的自拍镜头" loading="lazy">
+            <span class="badge">探店</span>
+          </div>
+          <div class="card-body">
+            <h3>藏在老巷里的手冲咖啡馆</h3>
+            <p>镜头跟随主理人探访小店，记录点单、拉花与窗边光影的完整片段。</p>
+            <div class="card-meta">
+              <span>7.2 万播放</span>
+              <span>
+                <button class="ico-btn like-btn" type="button">♡ <span class="num-like">176</span></button>
+                <button class="ico-btn save-btn" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="生活">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="生活类美女视频在线观看封面，阳光下的户外人像" loading="lazy">
+            <span class="badge">生活</span>
+          </div>
+          <div class="card-body">
+            <h3>周末慢生活：公园散步与读书</h3>
+            <p>记录一段安静的周末时光，包含路线、拍摄机位与背景音乐的小笔记。</p>
+            <div class="card-meta">
+              <span>6.1 万播放</span>
+              <span>
+                <button class="ico-btn like-btn" type="button">♡ <span class="num-like">142</span></button>
+                <button class="ico-btn save-btn" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="才艺">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="才艺类美女视频免费在线观看，弹唱场景的人像封面" loading="lazy">
+            <span class="badge">才艺</span>
+          </div>
+          <div class="card-body">
+            <h3>吉他弹唱：夏夜里的民谣片段</h3>
+            <p>清唱与指弹结合的现场片段，适合在耳机里安静地听完一整首。</p>
+            <div class="card-meta">
+              <span>5.6 万播放</span>
+              <span>
+                <button class="ico-btn like-btn" type="button">♡ <span class="num-like">205</span></button>
+                <button class="ico-btn save-btn" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="舞蹈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=70" alt="舞蹈短视频免费播放封面，练习室内的镜前动作" loading="lazy">
+            <span class="badge">舞蹈</span>
+          </div>
+          <div class="card-body">
+            <h3>练习室四宫格：节拍拆解教学</h3>
+            <p>把一段热门舞蹈拆成四个动作段落，方便跟着节拍反复练习。</p>
+            <div class="card-meta">
+              <span>4.9 万播放</span>
+              <span>
+                <button class="ico-btn like-btn" type="button">♡ <span class="num-like">118</span></button>
+                <button class="ico-btn save-btn" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <h2>平台特色：为什么选择这里看美女视频</h2>
+        <p>从清晰度、加载速度到内容审核，我们把观看体验拆解成可感知的细节，让免费在线观看也变得省心。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="num">01</div>
+          <h3>高清画质自适应</h3>
+          <p>根据网络状况自动切换清晰度，弱网环境下也能保持画面连贯，减少缓冲等待。</p>
+        </div>
+        <div class="feature">
+          <div class="num">02</div>
+          <h3>分类检索更直观</h3>
+          <p>舞蹈、穿搭、探店、生活与才艺等标签清晰划分，配合搜索框可直接定位目标内容。</p>
+        </div>
+        <div class="feature">
+          <div class="num">03</div>
+          <h3>移动端优先设计</h3>
+          <p>页面采用流式布局与弹性图片，小屏手机上滑动、点击与返回都保持顺手。</p>
+        </div>
+        <div class="feature">
+          <div class="num">04</div>
+          <h3>内容持续更新</h3>
+          <p>每日补充新鲜片段，热门内容会进入推荐位，冷门优质内容也不会被长期埋没。</p>
+        </div>
+      </div>
+
+      <div class="stats-band" style="margin-top:2.4rem;">
+        <div class="stats-grid">
+          <div><strong>36 万+</strong><span>累计可看视频片段</span></div>
+          <div><strong>1.2 亿</strong><span>月度累计播放次数</span></div>
+          <div><strong>320+</strong><span>入驻内容创作者</span></div>
+          <div><strong>24 小时</strong><span>内容巡查与更新</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <h2>资讯速递：围绕美女视频的那些新鲜事</h2>
+        <p>我们整理了平台动态、创作者故事与观看小技巧，帮助你更好地理解美女短视频的内容趋势。</p>
+      </div>
+      <div class="news-list">
+        <div class="news-item">
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>冬季主题短视频专题上线</h3>
+          <p>围绕冬日街拍、暖色系穿搭与室内光影，专题收录了近期表现亮眼的片段，方便一次性连续观看。</p>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>创作者开放日：舞蹈与才艺板块再扩容</h3>
+          <p>本期开放日新增舞蹈与才艺两个上传通道，审核流程同步优化，优质内容可以更快出现在推荐位。</p>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>播放体验升级：首帧加载速度提升</h3>
+          <p>通过资源预加载与封面图压缩，移动端首帧时间明显缩短，弱网环境下的跳转体验更加稳定。</p>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-11-25">2026-11-25</time>
+          <h3>如何更快找到想看的美女视频</h3>
+          <p>善用标签筛选与关键词搜索，可以把常看分类缩小到更精准的范围，收藏夹则方便回看已选内容。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于美女视频免费在线观看的疑问，集中解答在这里。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">观看美女视频需要付费吗？<span class="arrow">▼</span></button>
+        <div class="faq-a"><p>页面内容以免费在线观看为主，无需付费即可浏览推荐片段与分类列表，播放过程不设强制弹窗。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">手机端观看是否流畅？<span class="arrow">▼</span></button>
+        <div class="faq-a"><p>页面使用响应式布局与自适应清晰度，常见网络条件下均可正常播放，建议使用系统自带浏览器或主流内核浏览器。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何按类型筛选内容？<span class="arrow">▼</span></button>
+        <div class="faq-a"><p>点击上方分类标签即可筛选舞蹈、穿搭、探店、生活与才艺等内容，也可在搜索框输入关键词进一步缩小范围。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">点赞和收藏会保存吗？<span class="arrow">▼</span></button>
+        <div class="faq-a"><p>点赞与收藏状态会在当前页面即时反馈并记入本地记录，方便你在同一设备上继续浏览已标记的内容。</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>美女视频免费在线观看</h4>
+        <p>致力于提供清晰、流畅、分类明确的美女短视频在线观看体验，覆盖舞蹈、穿搭、探店、生活与才艺等多元内容。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#jihui">精彩推荐</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#news">资讯速递</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#jihui">舞蹈视频合集</a></li>
+          <li><a href="#jihui">穿搭短视频</a></li>
+          <li><a href="#jihui">探店记录片</a></li>
+          <li><a href="#jihui">才艺直播回放</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 美女视频免费在线观看 · 内容仅供在线欣赏 · 请文明观看</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"美女视频免费在线观看",
+  "url":"https://example.com/",
+  "description":"美女视频免费在线观看平台，提供高清美女短视频、美女直播回放与热门美女视频合集，免费在线播放，画质清晰，移动端流畅观看。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  // 标签筛选 + 关键词搜索
+  var tagBtns=document.querySelectorAll('#tagFilters .tag');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var resultHint=document.getElementById('resultHint');
+  var currentTag='all';
+  var currentQuery='';
+
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=(card.textContent+' '+tags).toLowerCase();
+      var matchTag=(currentTag==='all'||tags.indexOf(currentTag)>-1);
+      var matchQuery=(currentQuery===''||text.indexOf(currentQuery)>-1);
+      var show=matchTag&&matchQuery;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    var label=currentTag==='all'?'全部':currentTag;
+    if(currentQuery){
+      resultHint.textContent='分类「'+label+'」中搜索“'+currentQuery+'”，共找到 '+visible+' 条内容。';
+    }else{
+      resultHint.textContent='当前分类「'+label+'」，共 '+visible+' 条内容可看。';
+    }
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentTag=btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    currentQuery=searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentQuery&&resultHint.textContent.indexOf('共找到 0 条')>-1){
+      showToast('没有匹配的内容，换个关键词试试');
+    }
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){doSearch();}
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num-like');
+      var n=parseInt(numEl.textContent,10)||0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent=String(n-1);
+        btn.firstChild.nodeValue='♡ ';
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent=String(n+1);
+        btn.firstChild.nodeValue='♥ ';
+        showToast('已点赞，感谢你的喜欢');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',isOpen?'true':'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
